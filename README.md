@@ -1,4 +1,4 @@
-Explainable AI (XAI) is a set of methods and practices that make how an AI model reaches a decision or prediction understandable to humans. In this project, various class activation mapping (CAM) methods that are used in the Computer Vision XAI field, were compared with the Describable Textures Dataset (DTD). Hence a novel comparison approach was introduced - due to repetitive nature of images in the texture dataset, differences and similarities between different XAI methods were clearly highlighted. 
+Explainable AI (XAI) is a set of methods and practices used to understand how an AI model reaches a decision or prediction. In this project, various class activation mapping (CAM) methods, which are an important XAI methods in the Computer Vision field, were compared using the Describable Textures Dataset (DTD). Hence, a novel comparison approach was introduced, as due to repetitive nature of images in the texture dataset, differences and similarities between different XAI methods were clearly highlighted. 
 
 Some of the figures from the [report.pdf](report.pdf) of this project:
 |Intermediate Layer|Last Layer|
