@@ -1,4 +1,6 @@
-Comparing class activation mapping (CAM) methods with the Describable Textures Dataset (DTD). From the [report.pdf](report.pdf):
+Explainable AI (XAI) is a set of methods and practices that make how an AI model reaches a decision or prediction understandable to humans. In this project, various class activation mapping (CAM) methods that are used in the Computer Vision XAI field, were compared with the Describable Textures Dataset (DTD). Hence a novel comparison approach was introduced - due to repetitive nature of images in the texture dataset, differences and similarities between different XAI methods were clearly highlighted. 
+
+Some of the figures from the [report.pdf](report.pdf) of this project:
 |Intermediate Layer|Last Layer|
 |-------|-------------|
 | ![Logo](readme_imgs/Fig1.png) | ![Icon](readme_imgs/Fig2.png) |
